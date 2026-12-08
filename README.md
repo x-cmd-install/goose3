@@ -14,12 +14,12 @@ x install goose3
 
 ## Code insight
 
-Total: **66,570** lines of code across **259** files in the top 5 languages.
+Total: **66,846** lines of code across **259** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Html | 56,265 | 1,950 | 10,192 | 104 |
-| Python | 5,670 | 489 | 1,106 | 53 |
+| Python | 5,946 | 511 | 1,178 | 53 |
 | Svg | 2,671 | 0 | 0 | 1 |
 | Json | 1,425 | 0 | 0 | 97 |
 | ReStructuredText | 374 | 0 | 176 | 4 |
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 916 · **Forks**: 107 · **Open issues**: 93 · **Contributors**: 56
+- **Stars**: 916 · **Forks**: 108 · **Open issues**: 93 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 126 · **Open PRs**: 2 · **Closed issues**: 81 · **Open issues**: 12 · **Commits**: 789
+- **Releases**: 28 · **Merged PRs**: 127 · **Open PRs**: 2 · **Closed issues**: 81 · **Open issues**: 12 · **Commits**: 790
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 1 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 1 | 2 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 1 | 3 | 2 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 1 | 11 | 2 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 3 | 20 | 2 | 4 | 0 | 26 |
+| 30d | 2026-11-08 | 0 | 2 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-09 | 0 | 2 | 2 | 0 | 0 | 2 |
+| 90d | 2026-09-09 | 0 | 2 | 2 | 0 | 0 | 2 |
+| last180d | 2026-06-11 | 1 | 4 | 2 | 0 | 0 | 5 |
+| 360d | 2025-12-13 | 1 | 12 | 2 | 0 | 0 | 12 |
+| last720d | 2024-12-18 | 3 | 21 | 2 | 4 | 0 | 27 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for goose3 lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:59:02Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:18:33Z._
