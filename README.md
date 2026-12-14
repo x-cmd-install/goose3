@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 916 · **Forks**: 108 · **Open issues**: 93 · **Contributors**: 56
+- **Stars**: 915 · **Forks**: 108 · **Open issues**: 93 · **Contributors**: 56
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 2 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-14 | 0 | 2 | 2 | 0 | 0 | 2 |
-| 90d | 2026-09-14 | 0 | 2 | 2 | 0 | 0 | 2 |
-| last180d | 2026-06-16 | 1 | 4 | 2 | 0 | 0 | 4 |
-| 360d | 2025-12-18 | 1 | 12 | 2 | 0 | 0 | 12 |
-| last720d | 2024-12-23 | 3 | 21 | 2 | 4 | 0 | 27 |
+| 30d | 2026-11-14 | 0 | 2 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-15 | 0 | 2 | 2 | 0 | 0 | 2 |
+| 90d | 2026-09-15 | 0 | 2 | 2 | 0 | 0 | 2 |
+| last180d | 2026-06-17 | 1 | 4 | 2 | 0 | 0 | 4 |
+| 360d | 2025-12-19 | 1 | 12 | 2 | 0 | 0 | 12 |
+| last720d | 2024-12-24 | 3 | 21 | 2 | 4 | 0 | 27 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for goose3 lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:57:38Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:14:11Z._
