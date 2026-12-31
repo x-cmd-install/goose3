@@ -14,12 +14,12 @@ x install goose3
 
 ## Code insight
 
-Total: **66,918** lines of code across **260** files in the top 5 languages.
+Total: **66,969** lines of code across **261** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Html | 56,265 | 1,950 | 10,192 | 104 |
-| Python | 6,018 | 512 | 1,191 | 54 |
+| Python | 6,069 | 513 | 1,206 | 55 |
 | Svg | 2,671 | 0 | 0 | 1 |
 | Json | 1,425 | 0 | 0 | 97 |
 | ReStructuredText | 374 | 0 | 176 | 4 |
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.22` (2026-07-23)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 916 · **Forks**: 112 · **Open issues**: 93 · **Contributors**: 59
+- **Stars**: 916 · **Forks**: 113 · **Open issues**: 93 · **Contributors**: 60
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 130 · **Open PRs**: 3 · **Closed issues**: 81 · **Open issues**: 12 · **Commits**: 793
+- **Releases**: 28 · **Merged PRs**: 131 · **Open PRs**: 3 · **Closed issues**: 81 · **Open issues**: 12 · **Commits**: 794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 5 | 3 | 0 | 0 | 5 |
-| last60d | 2026-10-31 | 0 | 5 | 3 | 0 | 0 | 5 |
-| 90d | 2026-10-01 | 0 | 5 | 3 | 0 | 0 | 5 |
-| last180d | 2026-07-03 | 1 | 6 | 3 | 0 | 0 | 7 |
-| 360d | 2026-01-04 | 1 | 15 | 3 | 0 | 0 | 15 |
-| last720d | 2025-01-09 | 3 | 24 | 3 | 4 | 0 | 30 |
+| 30d | 2026-12-01 | 0 | 6 | 3 | 0 | 0 | 6 |
+| last60d | 2026-11-01 | 0 | 6 | 3 | 0 | 0 | 6 |
+| 90d | 2026-10-02 | 0 | 6 | 3 | 0 | 0 | 6 |
+| last180d | 2026-07-04 | 1 | 7 | 3 | 0 | 0 | 8 |
+| 360d | 2026-01-05 | 1 | 16 | 3 | 0 | 0 | 16 |
+| last720d | 2025-01-10 | 3 | 25 | 3 | 4 | 0 | 31 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for goose3 lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:38:57Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:27:42Z._
